@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: burlywood;
+}
+
+main {
+    width: 500px;
+    height: 600px;
+    background-color: antiquewhite;
+    border-radius: 60px;
+    border-style: solid;
+    display: flex;
+    flex-direction: column;  
+    align-items: center;     
+    text-align: center;      
+}
+
+img {
+    width: 200px;            
+    height: 200px;           
+    object-fit: cover;       
+    border-radius: 100%;
+    margin-top: 20px;
+}
+h2{
+    color:rgb(117, 98, 98);
+    font-family: "Elms Sans", sans-serif;
+}
+h3{
+    color:rgb(117, 98, 98);
+    font-family: "Elms Sans", sans-serif;
+    max-width:400px
+}
+li{
+    color:rgb(117, 98, 98);
+    font-family: "Elms Sans", sans-serif;
+    max-width:400px;
+    margin-bottom:7px;
+    font-weight:800
+}
+button>img{
+    max-width:30px;
+    max-height:30px;
+}
+button{
+    width:30px;
+    height:30px;
+}
+#c, #git{
+    width:30px;
+    height:30px;
+    margin-top:-20px;
+    margin-left:10px;
+    margin-right:-10px;
+}
